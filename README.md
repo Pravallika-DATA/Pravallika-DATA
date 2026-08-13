@@ -1,16 +1,33 @@
-## Hi there 👋
+# Hi, I'm Pravallika 👋
 
-<!--
-**Pravallika-DATA/Pravallika-DATA** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## Data Analyst | SQL | Power BI | Python | Data Analytics
 
-Here are some ideas to get you started:
+I'm a Data Analyst with experience in Healthcare Analytics, Business Intelligence, reporting, and dashboard development.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🛠️ Skills
+
+* **SQL** — Joins, CTEs, Subqueries, Window Functions, Aggregations
+* **Power BI** — Data Modeling, DAX, Power Query, Dashboard Development, Row Level Security
+* **Python** — Pandas, NumPy, Data Analysis
+* **Excel** — Pivot Tables, XLOOKUP, Data Analysis
+* **Data Analytics** — Data Cleaning, Transformation, EDA, Reporting
+
+### 📊 Featured Projects
+
+Coming soon — I'm currently building SQL + Power BI projects to showcase my data analytics skills.
+
+### 📚 Currently Learning
+
+* Advanced SQL
+* Power BI
+* Data Analytics
+* GitHub & Portfolio Development
+
+### 🎯 Career Goal
+
+To build impactful data analytics solutions that transform data into clear, actionable business insights.
+
+### 🔗 Connect With Me
+
+* LinkedIn
+* GitHub
